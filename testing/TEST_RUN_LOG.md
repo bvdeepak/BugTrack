@@ -1,0 +1,1 @@
+Tester name, Date (use full date),Browse + version, OS, App URL (file:///...), Notes.
